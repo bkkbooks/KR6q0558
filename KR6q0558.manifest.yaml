@@ -21,11 +21,11 @@ editions:
 - short: J
 assets:
   parts:
-  - {seq: 0, filename: KR6q0558_000.yaml, hash: 'sha256:0ce44b7c25923ffce3e05690b55ab495e8cebc5f868407396e882e349b7c174e'}
-  - {seq: 1, filename: KR6q0558_001.yaml, hash: 'sha256:7d4809619ba75ddbb6b5d4c024ac5ac7d3b43322953e121631c44914ffe22fc5'}
+  - {seq: 0, filename: KR6q0558_000.yaml, hash: 'sha256:e47dccd51625612cdf24efc0d5cbf358bd2442b89927f51842c63a5454550c85'}
+  - {seq: 1, filename: KR6q0558_001.yaml, hash: 'sha256:5832a1b5ba02b06469f6263911f7809b27ff9633fdb2a15914c886eaad44a111'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6q0558_000.markers.yaml, hash: 'sha256:5cec4b98377f47dd8e85b8f6738924ecf5b3bfc8f65b790f1c28f9a34b426fdc'}
-  - {seq: 1, role: markers, filename: assets/KR6q0558_001.markers.yaml, hash: 'sha256:f3894550decf1c85c1c51c239d0dc1257de5107c77b06205c1d45549c41ab55c'}
+  - {seq: 0, role: markers, filename: assets/KR6q0558_000.markers.yaml, hash: 'sha256:b774c86f36176658b9d5c51de2d5d918a87fa1fedf7b0d527ddb92dc4374c201'}
+  - {seq: 1, role: markers, filename: assets/KR6q0558_001.markers.yaml, hash: 'sha256:4bdc1d62dac0851ae7215689635c6d52933f8924955451094fec2fd2d4cdca39'}
 table_of_contents:
 - ref:
     seq: 0
@@ -447,7 +447,4 @@ table_of_contents:
   label: 萬松菴募塑佛引
   type: mulu
   level: 1
-hash: sha256:09226e1a0d7f21034a17e621a7773fcfb545fa4701f4b27b95ac0490b6cd09d2
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:46ba63ae1ee35a081f6046f3cca9d77265f184514fb6403894da3b62df72d91b
