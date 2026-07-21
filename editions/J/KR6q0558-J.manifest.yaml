@@ -19,17 +19,17 @@ metadata:
     short: J
 assets:
   parts:
-  - {seq: 0, filename: KR6q0558_000-J.yaml, hash: 'sha256:e47dccd51625612cdf24efc0d5cbf358bd2442b89927f51842c63a5454550c85'}
+  - {seq: 0, filename: KR6q0558_000-J.yaml, hash: 'sha256:5ba186da59b5b066e4abbff8d9f966c81838d971cd8619c9991270b35fa540c2'}
   - {seq: 1, filename: KR6q0558_001-J.yaml, hash: 'sha256:5832a1b5ba02b06469f6263911f7809b27ff9633fdb2a15914c886eaad44a111'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6q0558_000-J.markers.yaml, hash: 'sha256:84029e90a56ef8188c7ab94c8a7444d48668fcf59ea0c6ea72592472f78c8da9'}
+  - {seq: 0, role: markers, filename: assets/KR6q0558_000-J.markers.yaml, hash: 'sha256:8ae478657d98fa03e53f5c62ad78ba17e32a245cea79e4b7d6129162ae178c03'}
   - {seq: 1, role: markers, filename: assets/KR6q0558_001-J.markers.yaml, hash: 'sha256:44dde524c67a2c632881dff6608378b4bb5a8a534bc20d290fb994772ec480b4'}
 table_of_contents:
 - ref:
     seq: 0
     marker_id: KR6q0558_J_000-mulu-1
     span:
-    - front
+    - body
     - 0
     - 0
   label: 序
@@ -445,4 +445,4 @@ table_of_contents:
   label: 萬松菴募塑佛引
   type: mulu
   level: 1
-hash: sha256:6bf249370dc47bf334305ee0d687e4d149319e4337bfbd5e4e8b46b5efd48c00
+hash: sha256:21e2a5c04a3c5565db30dfda993c0d82787cf1acd5108f01961e3a63e2b91f1c

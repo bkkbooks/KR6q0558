@@ -1,13 +1,10 @@
 canonical_identifier: bkk:krp/KR6q0558/j/v1/juan/0
 seq: 0
-front:
+body:
   text: 玉眉亮禪師語錄序予昔奉命宰蜀新寧公事之暇謁曇華三山老人深蒙扣擊發明箇事迎老人於署中諮決宗旨門人中相與唱酬者有天湖定公雲林現公大笑崇公冷眼證公若玉眉禪師所稱機鋒峻捷識量超群者予敬服之老人嘗指目之曰此耳菴兄獅子兒也方是時甚幸良師益友晤對一堂將以永朝而永夕無何以併邑歸里旋任欒城牧商州瞬息夢遊廿年於茲適冰絃大師自蜀來持玉師語錄問序於予予受而閱之見其言言見諦句句超宗縱奪所施不啻身受鉗錘覺廿年前面目儼然在睹況冰公克承先志武林永壽笑公丕振家聲法化今且南行夫耳菴嵩和尚紹三巴掌祖之傳今師繼之能裕其後只令寶峰巴掌打盡天下無疑矣述而序之奚辭時康熙庚午秋九月上浣嘉禾法弟沈廷勱頓首撰
   hash: sha256:2fbfe29fd9490b48b58ec00a37630db55bf38a02ba24eee2dfc8d6d63b6688b4
   markers:
   - {type: 序, offset: 0, content: 序, id: KR6q0558_J_000-mulu-1, level: '1'}
-body:
-  text: ''
-  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
 metadata:
   title: 玉眉亮禪師語錄
   edition:
@@ -16,4 +13,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/J/J39/J39nB443.xml
     old_id: J39nB443
-hash: sha256:e47dccd51625612cdf24efc0d5cbf358bd2442b89927f51842c63a5454550c85
+hash: sha256:5ba186da59b5b066e4abbff8d9f966c81838d971cd8619c9991270b35fa540c2

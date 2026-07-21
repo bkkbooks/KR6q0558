@@ -21,17 +21,17 @@ editions:
 - short: J
 assets:
   parts:
-  - {seq: 0, filename: KR6q0558_000.yaml, hash: 'sha256:0ce44b7c25923ffce3e05690b55ab495e8cebc5f868407396e882e349b7c174e'}
+  - {seq: 0, filename: KR6q0558_000.yaml, hash: 'sha256:c62c9a030780d1a64e3bf442f2ff92d53176386a3fc462c07be90473c3c7a5e3'}
   - {seq: 1, filename: KR6q0558_001.yaml, hash: 'sha256:eeda934541641901d771333e3bfa2ddac0e915830f515833ae53012c3418f972'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6q0558_000.markers.yaml, hash: 'sha256:27ccd3259607ba468ea42f3935332a226aa848090b7afe06fa009530e75ef519'}
+  - {seq: 0, role: markers, filename: assets/KR6q0558_000.markers.yaml, hash: 'sha256:0b282a8c842503f312fbd171ac02a35962462fa3736ac430970f7e8ebb7f3024'}
   - {seq: 1, role: markers, filename: assets/KR6q0558_001.markers.yaml, hash: 'sha256:f1869a62d66fe0f4367ac9e22f58b7f4cc526cda1b569aa973e345a01b067b4a'}
 table_of_contents:
 - ref:
     seq: 0
     marker_id: KR6q0558_J_000-mulu-1
     span:
-    - front
+    - body
     - 0
     - 0
   label: 序
@@ -447,7 +447,7 @@ table_of_contents:
   label: 萬松菴募塑佛引
   type: mulu
   level: 1
-hash: sha256:f5a24fc0683230cbe6334e1476e43bb639bf8cb5612ceb1de1c358b787b09873
+hash: sha256:1175cfc8f7654141dd3570001c41f5b63ce8ed08315a51d11f37a76df8d4b224
 mappings:
 - canonical_identifier: bkk:mapping/variant-fold-v1
   hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
